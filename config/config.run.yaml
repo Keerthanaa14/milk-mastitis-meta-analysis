@@ -1,0 +1,40 @@
+# Main configuration. Edit studies.tsv to describe your studies.
+studies: config/studies.tsv
+
+# meta-analysis
+min_studies: 2          # a feature must be measured in at least this many studies (>= 2)
+primary_model: RE       # RE (random-effects, REML) | HK (Hartung-Knapp) | FE | Stouffer
+forest_top: 20          # forest plots for the top N features of each meta-analysis (must be >= 1)
+
+# DE methods for miRNA counts: the first is primary, the second must confirm (same direction, FDR < fdr).
+# Use [edger] alone to skip DESeq2. (Proteins always use limma.)
+mirna_methods: [edger, deseq2]
+
+# QC plots (per-study PDFs under results/qc/). Set false to skip.
+make_qc: true
+
+# DE options (proteins)
+min_valid: 0.7          # fraction of valid values needed in at least one group
+protein_normalize: median   # median | none
+
+# candidate selection
+fdr: 0.1
+min_log2fc: 0.58        # 1.5-fold
+max_i2: 50              # percent
+tier1_min_studies: 3     # 4 RNA / 3 protein studies for mastitis_vs_healthy
+
+# optional miRNA -> target gene table (columns: mirna, gene); leave empty to skip pairing
+targets: ""
+
+# Which RNA contrast to integrate with which protein contrast (default: the same contrast label in both omics).
+# Example for "subclinical miRNA markers vs the protein signature of mastitis":
+integrations:
+  mastitis:
+    mirna: mastitis_vs_healthy
+    protein: mastitis_vs_healthy
+  subclinical_rna__mastitis_protein:
+    mirna: subclinical_vs_healthy
+    protein: mastitis_vs_healthy
+  subclinical:
+    mirna: subclinical_vs_healthy
+    protein: subclinical_vs_healthy

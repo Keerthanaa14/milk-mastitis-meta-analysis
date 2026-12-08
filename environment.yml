@@ -1,0 +1,19 @@
+name: mastitis-meta
+channels: [conda-forge, bioconda]
+dependencies:
+  - snakemake
+  - r-base
+  - r-metafor
+  - bioconductor-limma
+  - bioconductor-edger
+  - bioconductor-deseq2
+  - r-ggplot2
+  - r-pheatmap
+  - r-rcolorbrewer
+  - r-rtsne
+  - r-scales
+  - r-gridextra
+  - python
+  - numpy
+  - scipy
+  - pandas

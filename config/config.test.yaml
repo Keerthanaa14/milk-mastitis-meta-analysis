@@ -1,0 +1,20 @@
+# Main configuration. Edit studies.tsv to describe your studies.
+studies: config/studies.test.tsv
+
+# meta-analysis
+min_studies: 2          # a feature must be measured in at least this many studies (>= 2)
+primary_model: RE       # RE (random-effects, REML) | HK (Hartung-Knapp) | FE | Stouffer
+forest_top: 20          # forest plots for the top N features of each meta-analysis
+
+# DE options (proteins)
+min_valid: 0.7          # fraction of valid values needed in at least one group
+protein_normalize: median   # median | none
+
+# candidate selection
+fdr: 0.05
+min_log2fc: 0.58        # 1.5-fold
+max_i2: 50              # percent
+tier1_min_studies: 3
+
+# optional miRNA -> target gene table (columns: mirna, gene); leave empty to skip pairing
+targets: "tests/data/targets.tsv"

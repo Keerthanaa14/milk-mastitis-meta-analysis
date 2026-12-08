@@ -1,0 +1,7 @@
+study	omic	de_type	matrix	samples	case	control	contrast
+mirna_A	mirna	mirna_counts	tests/data/mirna_A/counts.tsv	tests/data/mirna_A/samples.tsv	mastitis	healthy	mastitis_vs_healthy
+mirna_B	mirna	mirna_counts	tests/data/mirna_B/counts.tsv	tests/data/mirna_B/samples.tsv	mastitis	healthy	mastitis_vs_healthy
+mirna_C	mirna	mirna_counts	tests/data/mirna_C/counts.tsv	tests/data/mirna_C/samples.tsv	mastitis	healthy	mastitis_vs_healthy
+prot_A	protein	protein_matrix	tests/data/prot_A/matrix.tsv	tests/data/prot_A/samples.tsv	mastitis	healthy	mastitis_vs_healthy
+prot_B	protein	protein_matrix	tests/data/prot_B/matrix.tsv	tests/data/prot_B/samples.tsv	mastitis	healthy	mastitis_vs_healthy
+prot_C	protein	protein_matrix	tests/data/prot_C/matrix.tsv	tests/data/prot_C/samples.tsv	mastitis	healthy	mastitis_vs_healthy

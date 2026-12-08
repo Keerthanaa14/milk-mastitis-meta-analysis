@@ -1,0 +1,13 @@
+results/
+results_*/
+logs/
+data/
+tests/
+.snakemake/
+*.out
+*.rds
+*.RData
+*.fastq*
+*.raw
+proteinGroups.txt
+__pycache__/

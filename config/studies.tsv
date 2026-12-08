@@ -1,0 +1,7 @@
+study	omic	de_type	matrix	samples	case	control	contrast
+PXD012289_protein	protein	protein_lfq	data/PXD012289/proteinGroups.txt	data/PXD012289/samples.tsv	subclinical	healthy	subclinical_vs_healthy
+PXD007516_protein	protein	protein_lfq	data/PXD007516/proteinGroups.txt	data/PXD007516/samples.tsv	infected	control	subclinical_vs_healthy
+miRNA_studyA	mirna	mirna_counts	data/miRNA_A/counts.tsv	data/miRNA_A/samples.tsv	mastitis	healthy	subclinical_vs_healthy
+miRNA_studyB	mirna	mirna_counts	data/miRNA_B/counts.tsv	data/miRNA_B/samples.tsv	mastitis	healthy	subclinical_vs_healthy
+miRNA_studyC	mirna	mirna_counts	data/miRNA_C/counts.tsv	data/miRNA_C/samples.tsv	subclinical	healthy	subclinical_vs_healthy
+miRNA_studyC	mirna	mirna_counts	data/miRNA_C/counts.tsv	data/miRNA_C/samples.tsv	clinical	healthy	clinical_vs_healthy
